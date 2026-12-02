@@ -1,0 +1,12 @@
+# Urushi: a lacquer card whose border turns to gold leaf as you type.
+background       = "#0f0a09"
+background-alpha = 0.82
+text             = "#f4ecdf"
+placeholder      = "#8f7d74"
+text-error       = "#f2826a"
+border           = "rgba(3a2a26ff) rgba(7a6660ff) 45deg"
+border-active    = "rgba(f0cd88ff) rgba(e2b25cff) rgba(e5583bff) rgba(a8321cff) rgba(e2b25cff) rgba(f0cd88ff) 45deg"
+border-error     = "#f2826a"
+border-alpha     = 1.0
+selection        = "#ec6a48"
+selection-alpha  = 0.45

@@ -1,0 +1,13 @@
+# Urushi: a lacquer card framed in gold leaf and vermilion.
+background                = "#140e0d"
+background-alpha          = 1.0
+text                      = "#eee4d3"
+border                    = "rgba(f0cd88ff) rgba(e2b25cff) rgba(e5583bff) rgba(a8321cff) rgba(e2b25cff) rgba(f0cd88ff) 45deg"
+border-alpha              = 1.0
+scrim                     = "#0a0706"
+scrim-alpha               = 0.55
+selected-background       = "#e5583b"
+selected-background-alpha = 0.14
+selected-text             = "#f0cd88"
+selected-border           = "rgba(f0cd88ff) rgba(e2b25cff) rgba(e5583bff) rgba(a8321cff) rgba(e2b25cff) rgba(f0cd88ff) 45deg"
+selected-border-alpha     = 0.55

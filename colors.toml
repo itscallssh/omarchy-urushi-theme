@@ -1,0 +1,37 @@
+# Urushi: Japanese lacquerware. Warm black lacquer, vermilion shu,
+# gold dust (kinpun) and the ivory of an old moon.
+mode = "dark"
+
+accent = "#ec6a48"
+selection = "#3a2420"
+muted = "#7a6660"
+
+background = "#140e0d"
+dark_background = "#0f0a09"
+darker_background = "#0a0706"
+lighter_background = "#201715"
+
+foreground = "#eee4d3"
+dark_foreground = "#b3a594"
+light_foreground = "#f4ecdf"
+bright_foreground = "#fbf6ee"
+
+red = "#e5583b"
+yellow = "#e2b25c"
+orange = "#ef8a4f"
+green = "#a9b97a"
+cyan = "#8cc0b4"
+blue = "#8aa6d6"
+magenta = "#d98aa6"
+brown = "#a87b5b"
+
+bright_red = "#f2826a"
+bright_yellow = "#f0cd88"
+bright_green = "#c3d09b"
+bright_cyan = "#acd5cb"
+bright_blue = "#aec2e6"
+bright_magenta = "#e9adc2"
+
+# Gold leaf and vermilion lacquer, gold back to gold so it turns without a seam.
+hyprland_active_border = "rgba(f0cd88ff) rgba(e2b25cff) rgba(e5583bff) rgba(a8321cff) rgba(e2b25cff) rgba(f0cd88ff) 45deg"
+hyprland_inactive_border = "rgba(3a2a26cc) rgba(221816cc) 45deg"
