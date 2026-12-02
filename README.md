@@ -8,6 +8,8 @@ theme brings those materials to the desktop: warm black lacquer for the
 background, ivory text, vermilion and gold leaf for the highlights, and four
 original 4K backgrounds. Each one has its own intro and a seamless loop.
 
+![Urushi on the desktop](preview.png)
+
 ![Tsuki](backgrounds/1-tsuki.jpg)
 
 | Nagashi | Yama | Nami |
