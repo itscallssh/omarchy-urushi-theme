@@ -23,12 +23,7 @@ original 4K backgrounds. Each one has its own intro and a seamless loop.
   gold, persimmon, moss, celadon, indigo and plum. Every colour reads at 5:1 or
   better on the background.
 - **Gold leaf border**: the focused window's border runs from gold leaf to
-  vermilion lacquer and back, and turns slowly around the window, once every
-  ten seconds. A warm halo of the same colours turns with it, and a thin sheen
-  sits inside, like light on polished lacquer.
-- **Brushstroke motion**: windows sweep up into place and slow down without
-  overshooting, close with a short fade, and workspaces slide vertically with
-  a soft fade.
+  vermilion lacquer and back.
 - **Shell**: menus, the launcher and the lock screen are lacquer cards framed
   in gold leaf and vermilion.
 - **Backgrounds**: four, all 3840x2160, each with a 4K intro and a seamless
@@ -58,23 +53,12 @@ rm -rf ~/.config/omarchy/themes/urushi/.git
 omarchy theme set urushi
 ```
 
-The turning border, halo, sheen and window motion live in `hyprland.lua`.
-Omarchy drops a theme's Lua when the theme is installed with
-`omarchy theme install <git url>` (anything cloned with a `.git` folder), so
-install it as above, without the `.git` folder. Installed from git, Urushi
-still has its palette, its gold leaf borders and shell, and its backgrounds,
-intros and loops, but the border stands still.
-
 ## Notes
 
 - Intros play when you log in, switch to Urushi, or pick one of its
   backgrounds. `omarchy theme bg intro toggle` turns them off on their own.
-- Appearance > Animations turns every animation here off, the turning border
-  and the loops included.
-- Omarchy pauses the background loops on battery by itself; the border keeps
-  turning. If you want it still on a laptop, turn animations off.
-- Needs Hyprland 0.57 or newer for the inner sheen (`decoration.glow`) and the
-  turning halo.
+- Appearance > Animations turns the intros and loops off.
+- Omarchy pauses the background loops on battery by itself.
 
 ## License
 
